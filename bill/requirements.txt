@@ -1,0 +1,8 @@
+# =============================================
+#   PROJECT XS GAME - bill/requirements.txt
+#   Dependencias necesarias para correr el juego
+# =============================================
+
+pygame>=2.5.0
+PyOpenGL>=3.1.7
+PyOpenGL_accelerate>=3.1.7

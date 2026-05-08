@@ -1,0 +1,4 @@
+PROJECT XS GAME - Log de Errores
+Este archivo se crea automaticamente al iniciar el juego.
+Cualquier error, warning o crash quedara registrado aqui.
+============================================================
